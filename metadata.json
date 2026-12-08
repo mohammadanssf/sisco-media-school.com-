@@ -1,0 +1,6 @@
+{
+  "name": "SISCO Media School",
+  "description": "Creative media and digital skills training institution in Kerala, India offering Graphic Designing, Digital Marketing, Video Editing, UI/UX Designing, and AI Tools & Development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
